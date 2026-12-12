@@ -2,6 +2,7 @@
 	{"keys": ["ctrl+s"], "command": "save_all", "args": {"async": true}},
 	{"keys": ["ctrl+alt+s"], "command": "ai_capture_scroll_position"},
 	{"keys": ["ctrl+alt+l"], "command": "ccstatusline_editor_open"},
+	{"keys": ["ctrl+alt+r"], "command": "refresh_folder_list"},
 
 	// Escape goes to whatever has focus. The default keymap hides any visible
 	// panel (e.g. the build output) on Escape even while a view has focus, and
